@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "KeysHookConsoleApp/1.0.0": {
+        "runtime": {
+          "KeysHookConsoleApp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "KeysHookConsoleApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
